@@ -830,8 +830,8 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8484388,Daniil But,L,UTA,2005-02-15,203.0,"6' 5""",RUS,R,19,L
 8482624,Daniil Miromanov,D,CGY,1997-07-11,198.0,"6' 4""",RUS,R,42,D
 8481536,Daniil Misyul,D,NJD,2000-10-20,176.0,"6' 3""",BLR,L,93,D
-8480193,Daniil Tarasov,G,DET,1999-03-27,196.0,"6' 6""",RUS,L,40,G
 8476549,Daniil Tarasov,R,S.J,,,,,,,
+8480193,Daniil Tarasov,G,DET,1999-03-27,196.0,"6' 6""",RUS,L,40,G
 8482101,Danil Gushchin,L,SJS,2002-02-06,165.0,"5' 8""",RUS,L,75,L
 8481515,Danil Yurtaykin,L,S.J,1997-07-01,165.0,"5' 11""",RUS,R,75,L
 8483526,Danil Zhilkin,C,WPG,2003-12-19,192.0,"6' 1""",RUS,L,53,C
@@ -2373,8 +2373,8 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8474571,Mikkel Boedker,L,OTT,1989-12-16,210.0,"6' 0""",DNK,L,89,L
 8469459,Mikko Koivu,C,CBJ,1983-03-12,219.0,"6' 3""",FIN,L,9,C
 8475156,Mikko Koskinen,G,EDM,1988-07-18,202.0,"6' 7""",FIN,L,19,G
-8482247,Mikko Lehtonen,D,CBJ,1994-01-16,196.0,"6' 0""",FIN,L,46,D
 8471747,Mikko Lehtonen,R,BOS,1987-04-01,196.0,"6' 3""",FIN,R,68,R
+8482247,Mikko Lehtonen,D,CBJ,1994-01-16,196.0,"6' 0""",FIN,L,46,D
 8478420,Mikko Rantanen,R,DAL,1996-10-29,215.0,"6' 4""",FIN,L,96,R
 8484933,Mikulas Hovorka,D,FLA,2001-07-01,229.0,"6' 6""",CZE,R,96,D
 8460577,Milan Hejduk,R,COL,1976-02-14,190.0,"6' 0""",CZE,R,23,R
@@ -2430,7 +2430,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8477464,Nic Petan,C,MIN,1995-03-22,179.0,"5' 9""",CAN,L,19,L
 8477491,Nicholas Baptiste,R,BUF,1995-08-04,205.0,"6' 1""",CAN,R,13,R
 8476406,Nicholas Shore,C,WPG,1992-09-26,195.0,"6' 1""",USA,R,25,C
-8481720,Nick Abruzzese,C,TOR,1999-06-04,160.0,"5' 9""",USA,L,26,C
+8481720,Nick Abruzzese,C,TBL,1999-06-04,160.0,"5' 9""",USA,L,26,C
 8475760,Nick Bjugstad,C,NJD,1992-07-17,215.0,"6' 6""",USA,R,27,C
 8483565,Nick Blankenburg,D,TOR,1998-05-12,175.0,"5' 9""",USA,R,77,D
 8474009,Nick Bonino,C,NYR,1988-04-20,196.0,"6' 1""",USA,L,13,C
@@ -2844,8 +2844,8 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8477451,Ryan Hartman,R,MIN,1994-09-20,181.0,"6' 0""",USA,R,38,R
 8469681,Ryan Hollweg,L,ARI,1983-04-23,212.0,"5' 10""",USA,L,15,L
 8475793,Ryan Johansen,C,COL,1992-07-31,218.0,"6' 3""",CAN,R,92,C
-8460527,Ryan Johnson,C,CHI,1976-06-14,199.0,"6' 1""",CAN,L,17,C
 8481564,Ryan Johnson,D,BUF,2001-07-24,170.0,"6' 0""",USA,L,33,D
+8460527,Ryan Johnson,C,CHI,1976-06-14,199.0,"6' 1""",CAN,L,17,C
 8478963,Ryan Johnston,D,MTL,1992-02-14,180.0,"5' 10""",CAN,R,75,D
 8471323,Ryan Jones,L,EDM,1984-06-14,208.0,"6' 1""",CAN,L,28,L
 8471972,Ryan Keller,R,OTT,1984-01-06,196.0,"5' 10""",CAN,R,46,R
@@ -2961,8 +2961,8 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8468224,Sean Avery,L,NYR,1980-04-10,195.0,"5' 10""",CAN,L,16,L
 8473905,Sean Bentivoglio,L,NYI,1985-10-16,190.0,"5' 10""",CAN,L,67,L
 8470176,Sean Bergenheim,L,MIN,1984-02-08,201.0,"5' 11""",FIN,L,23,L
-8473913,Sean Collins,D,WSH,1983-10-30,205.0,"6' 1""",USA,R,62,D
 8474744,Sean Collins,C,WSH,1988-12-29,198.0,"6' 1""",CAN,L,53,C
+8473913,Sean Collins,D,WSH,1983-10-30,205.0,"6' 1""",USA,R,62,D
 8476461,Sean Couturier,C,PHI,1992-12-07,211.0,"6' 3""",CAN,L,14,C
 8479413,Sean Day,D,TBL,1998-01-09,218.0,"6' 3""",CAN,L,74,D
 8480434,Sean Durzi,D,NYR,1998-10-21,195.0,"6' 0""",CAN,R,50,D
@@ -3184,6 +3184,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8468518,Tomas Kopecky,R,FLA,1982-02-05,210.0,"6' 3""",SVK,L,82,R
 8474693,Tomas Kubalik,R,CBJ,1990-05-01,212.0,"6' 2""",CZE,R,33,R
 8474649,Tomas Kundratek,D,WSH,1989-12-26,201.0,"6' 2""",CZE,R,36,D
+8484880,Tomas Lavoie,D,UTA,,,,,,,
 8469689,Tomas Mojzis,D,MIN,1982-05-02,195.0,"6' 1""",CZE,L,6,D
 8477931,Tomas Nosek,L,FLA,1992-09-01,210.0,"6' 3""",CZE,L,92,L
 8469521,Tomas Plekanec,C,MTL,1982-10-31,190.0,"5' 11""",CZE,L,14,C
@@ -3324,6 +3325,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8473537,Viktor Stalberg,L,OTT,1986-01-17,209.0,"6' 3""",SWE,L,24,L
 8477300,Viktor Svedberg,D,CHI,1991-05-24,238.0,"6' 8""",SWE,L,43,D
 8474588,Viktor Tikhonov,R,ARI,1988-05-12,189.0,"6' 2""",RUS,R,9,R
+8482759,Viljami Marjala,L,EDM,,,,,,,
 8481572,Ville Heinola,D,VGK,2001-02-03,178.0,"5' 11""",FIN,L,14,D
 8478024,Ville Husso,G,ANA,1995-02-06,205.0,"6' 3""",FIN,L,35,G
 8473385,Ville Koistinen,D,FLA,1982-06-17,187.0,"5' 11""",FIN,L,6,D

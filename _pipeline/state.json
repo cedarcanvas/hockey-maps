@@ -1,7 +1,7 @@
 {
   "lastBuild": {
-    "totalShots": 924943,
-    "players": 1830,
+    "totalShots": 929216,
+    "players": 1833,
     "hexes": 208,
     "seasons": [
       "2018",
@@ -15,10 +15,10 @@
       "2026"
     ],
     "current": "2026",
-    "currentShots": 35219,
-    "dataThrough": "2026-11-30",
+    "currentShots": 39492,
+    "dataThrough": "2026-12-07",
     "defaultSeason": "2025"
   },
-  "lastRun": "2026-12-01T00:07+00:00",
+  "lastRun": "2026-12-08T00:34+00:00",
   "lastRun_result": "ok"
 }
