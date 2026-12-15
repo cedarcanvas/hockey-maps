@@ -95,7 +95,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8479312,Alex Lyon,G,BUF,1992-12-09,201.0,"6' 1""",USA,L,34,G
 8477968,Alex Nedeljkovic,G,SJS,1996-01-07,189.0,"6' 0""",USA,L,39,G
 8481618,Alex Newhook,C,MTL,2001-01-28,190.0,"5' 10""",CAN,L,18,C
-8479423,Alex Nylander,L,TOR,1998-03-02,192.0,"6' 1""",CAN,R,92,R
+8479423,Alex Nylander,L,CGY,1998-03-02,192.0,"6' 1""",CAN,R,92,R
 8471214,Alex Ovechkin,L,WSH,1985-09-17,235.0,"6' 3""",RUS,R,8,L
 8474565,Alex Pietrangelo,D,VGK,1990-01-18,210.0,"6' 3""",CAN,R,27,D
 8474046,Alex Plante,D,EDM,1989-05-09,230.0,"6' 4""",CAN,R,48,D
@@ -160,7 +160,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8460639,Andre Roy,R,CGY,1975-02-08,229.0,"6' 4""",USA,L,27,R
 8476960,Andreas Athanasiou,C,CHI,1994-08-06,188.0,"6' 2""",CAN,L,72,C
 8480158,Andreas Borgman,D,T.B,1995-06-18,199.0,"6' 0""",SWE,L,55,D
-8477971,Andreas Englund,D,DET,1996-01-21,189.0,"6' 3""",SWE,L,39,D
+8477971,Andreas Englund,D,CGY,1996-01-21,189.0,"6' 3""",SWE,L,39,D
 8475372,Andreas Engqvist,C,MTL,1987-12-23,199.0,"6' 4""",SWE,R,63,C
 8477341,Andreas Johnsson,L,SJS,1994-11-21,181.0,"5' 10""",SWE,L,18,L
 8468534,Andreas Lilja,D,PHI,1975-07-13,220.0,"6' 3""",SWE,L,6,D
@@ -251,6 +251,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8477415,Anton Slepyshev,L,EDM,1994-05-13,221.0,"6' 2""",RUS,R,58,L
 8471873,Anton Stralman,D,BOS,1986-08-01,190.0,"5' 11""",SWE,R,6,D
 8468501,Anton Volchenkov,D,NSH,1982-02-25,220.0,"6' 1""",RUS,L,20,D
+8484238,Anton Wahlberg,C,ANA,,,,,,,
 8481637,Anton Wedin,L,CHI,1993-03-01,195.0,"5' 11""",SWE,L,57,L
 8468704,Antti Miettinen,R,WPG,1980-07-03,190.0,"6' 0""",FIN,R,20,R
 8474550,Antti Niemi,G,MTL,1983-08-29,209.0,"6' 2""",FIN,L,37,G
@@ -301,6 +302,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8484762,Beckett Sennecke,R,ANA,2006-01-28,206.0,"6' 3""",CAN,R,45,R
 8471750,Ben Bishop,G,DAL,1986-11-21,215.0,"6' 7""",USA,L,30,G
 8475279,Ben Chiarot,D,DET,1991-05-09,219.0,"6' 3""",CAN,L,7,D
+8484805,Ben Danford,D,TOR,,,,,,,
 8470280,Ben Eager,L,EDM,1984-01-22,226.0,"6' 2""",CAN,L,55,L
 8479416,Ben Gleason,D,DAL,1998-03-25,185.0,"6' 1""",USA,L,63,D
 8466300,Ben Guite,R,NSH,1978-07-17,210.0,"6' 1""",CAN,R,40,R
@@ -318,6 +320,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8475681,Ben Scrivens,G,MTL,1986-09-11,181.0,"6' 2""",CAN,L,40,G
 8475328,Ben Sexton,C,OTT,,,,,,,
 8474727,Ben Smith,R,TOR,1988-07-11,203.0,"5' 11""",USA,R,18,R
+8484834,Ben Steeves,L,NJD,,,,,,,
 8476043,Ben Street,C,N.J,1987-02-13,190.0,"6' 0""",CAN,L,46,C
 8478049,Ben Thomas,D,T.B,1996-05-28,187.0,"6' 1""",CAN,R,56,D
 8476526,Ben Thomson,L,N.J,1993-01-16,205.0,"6' 3""",CAN,L,43,L
@@ -379,7 +382,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8475097,Brad Thiessen,G,PIT,1986-03-19,180.0,"6' 0""",CAN,L,35,G
 8468515,Brad Winchester,L,S.J,1981-03-01,230.0,"6' 5""",USA,L,15,L
 8474651,Braden Holtby,G,DAL,1989-09-16,211.0,"6' 2""",CAN,L,70,G
-8482073,Braden Schneider,D,NYR,2001-09-20,202.0,"6' 2""",CAN,R,45,D
+8482073,Braden Schneider,D,BUF,2001-09-20,202.0,"6' 2""",CAN,R,45,D
 8484203,Bradly Nadeau,L,CAR,2005-05-05,172.0,"5' 11""",CAN,R,29,L
 8477041,Brady Austin,D,BUF,1993-06-16,230.0,"6' 4""",CAN,L,67,D
 8481442,Brady Keeper,D,FLA,1996-06-05,194.0,"6' 2""",CAN,R,25,D
@@ -739,7 +742,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8470295,Connor James,L,PIT,1982-08-25,180.0,"5' 10""",CAN,R,36,L
 8477881,Connor Jones,C,NYI,1990-08-16,182.0,"5' 9""",CAN,L,48,C
 8475303,Connor Knapp,G,BUF,1990-05-01,206.0,"6' 6""",USA,L,49,G
-8482067,Connor Mackey,D,NYR,1996-09-12,190.0,"6' 2""",USA,L,3,D
+8482067,Connor Mackey,D,CHI,1996-09-12,190.0,"6' 2""",USA,L,3,D
 8478402,Connor McDavid,C,EDM,1997-01-13,193.0,"6' 1""",CAN,L,97,C
 8481580,Connor McMichael,L,STL,2001-01-15,183.0,"6' 0""",CAN,L,24,C
 8476473,Connor Murphy,D,EDM,1993-03-26,212.0,"6' 4""",USA,R,5,D
@@ -830,8 +833,8 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8484388,Daniil But,L,UTA,2005-02-15,203.0,"6' 5""",RUS,R,19,L
 8482624,Daniil Miromanov,D,CGY,1997-07-11,198.0,"6' 4""",RUS,R,42,D
 8481536,Daniil Misyul,D,NJD,2000-10-20,176.0,"6' 3""",BLR,L,93,D
-8476549,Daniil Tarasov,R,S.J,,,,,,,
 8480193,Daniil Tarasov,G,DET,1999-03-27,196.0,"6' 6""",RUS,L,40,G
+8476549,Daniil Tarasov,R,S.J,,,,,,,
 8482101,Danil Gushchin,L,SJS,2002-02-06,165.0,"5' 8""",RUS,L,75,L
 8481515,Danil Yurtaykin,L,S.J,1997-07-01,165.0,"5' 11""",RUS,R,75,L
 8483526,Danil Zhilkin,C,WPG,2003-12-19,192.0,"6' 1""",RUS,L,53,C
@@ -1010,7 +1013,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8476331,Dylan DeMelo,D,WPG,1993-05-01,195.0,"6' 1""",CAN,R,2,D
 8482663,Dylan Duke,L,TBL,2003-03-04,177.0,"5' 10""",USA,L,53,L
 8480263,Dylan Ferguson,G,OTT,1998-09-20,189.0,"6' 1""",CAN,L,1,G
-8479580,Dylan Gambrell,C,OTT,1996-08-26,195.0,"6' 0""",USA,R,14,C
+8479580,Dylan Gambrell,C,MIN,1996-08-26,195.0,"6' 0""",USA,R,14,C
 8482193,Dylan Garand,G,NYR,2002-06-07,185.0,"6' 1""",CAN,L,33,G
 8482699,Dylan Guenther,R,UTA,2003-04-10,175.0,"6' 2""",CAN,R,11,R
 8482077,Dylan Holloway,L,STL,2001-09-23,203.0,"6' 1""",CAN,L,36,L
@@ -1270,6 +1273,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8469454,Ilya Kovalchuk,L,WSH,1983-04-15,222.0,"6' 3""",RUS,R,17,L
 8480950,Ilya Lyubushkin,D,NSH,1994-04-06,201.0,"6' 2""",RUS,R,46,D
 8481624,Ilya Mikheyev,R,TBL,1994-10-10,195.0,"6' 3""",RUS,L,65,R
+8484996,Ilya Nabokov,G,COL,,,,,,,
 8484999,Ilya Protas,L,WSH,2006-07-18,225.0,"6' 6""",BLR,L,62,L
 8478492,Ilya Samsonov,G,VGK,1997-02-22,208.0,"6' 3""",RUS,L,30,G
 8482470,Ilya Solovyov,D,PIT,2000-07-20,208.0,"6' 3""",BLR,L,98,D
@@ -1285,7 +1289,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8480276,Ivan Chekhovich,L,S.J,1999-01-04,185.0,"5' 10""",RUS,L,82,L
 8484984,Ivan Demidov,R,MTL,2005-12-10,192.0,"6' 1""",RUS,L,93,R
 8478905,Ivan Fedotov,G,PHI,1996-11-28,214.0,"6' 7""",FIN,L,82,G
-8483930,Ivan Ivan,C,COL,2002-08-20,190.0,"6' 0""",CZE,L,82,C
+8483930,Ivan Ivan,C,BOS,2002-08-20,190.0,"6' 0""",CZE,L,82,C
 8483491,Ivan Miroshnichenko,L,WSH,2004-02-04,185.0,"6' 1""",RUS,R,63,L
 8481031,Ivan Prosvetov,G,COL,1999-03-05,175.0,"6' 5""",RUS,L,50,G
 8478500,Ivan Provorov,D,CBJ,1997-01-13,201.0,"6' 1""",RUS,L,9,D
@@ -2101,6 +2105,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8458530,Markus Naslund,L,NYR,1973-07-30,191.0,"6' 0""",SWE,L,91,L
 8479338,Markus Niemelainen,D,EDM,1998-06-08,190.0,"6' 6""",FIN,L,80,D
 8478906,Markus Nutivaara,D,FLA,1994-06-06,191.0,"6' 1""",FIN,L,65,D
+8484497,Maros Jedlicka,C,COL,,,,,,,
 8483546,Marshall Rifai,D,TOR,1998-03-16,213.0,"6' 2""",CAN,L,83,D
 8481569,Marshall Warren,D,NYI,2001-04-20,195.0,"5' 11""",USA,L,41,D
 8462047,Martin Biron,G,NYR,1977-08-15,186.0,"6' 2""",CAN,L,43,G
@@ -2186,8 +2191,8 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8479644,Matt Luff,R,STL,1997-05-05,196.0,"6' 2""",CAN,R,64,R
 8474709,Matt Martin,L,NYI,1989-05-08,220.0,"6' 3""",CAN,L,17,L
 8470852,Matt Moulson,L,BUF,,,,,,,
-8483575,Matt Murray,G,NSH,1998-02-02,200.0,"6' 1""",CAN,L,32,G
 8476899,Matt Murray,G,SEA,1994-05-25,178.0,"6' 4""",CAN,L,30,G
+8483575,Matt Murray,G,NSH,1998-02-02,200.0,"6' 1""",CAN,L,32,G
 8476442,Matt Nieto,L,PIT,1992-11-05,190.0,"5' 11""",USA,L,83,L
 8471702,Matt Niskanen,D,PHI,1986-12-06,203.0,"6' 1""",USA,R,2,D
 8471700,Matt Pelech,R,S.J,1987-09-04,230.0,"6' 4""",CAN,R,42,R
@@ -2420,8 +2425,8 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8470843,Nathan McIver,D,ANA,1985-01-06,205.0,"6' 2""",CAN,L,48,D
 8470136,Nathan Oystrick,D,STL,1982-12-17,213.0,"5' 11""",CAN,L,39,D
 8469509,Nathan Paetsch,D,CBJ,1983-03-30,198.0,"6' 1""",CAN,L,17,D
-8468503,Nathan Smith,C,MIN,1982-02-09,206.0,"6' 2""",CAN,L,27,C
 8480979,Nathan Smith,C,ARI,1998-10-19,177.0,"6' 0""",USA,R,13,C
+8468503,Nathan Smith,C,MIN,1982-02-09,206.0,"6' 2""",CAN,L,27,C
 8477573,Nathan Walker,L,STL,1994-02-07,186.0,"5' 9""",AUS,L,79,L
 8475172,Nazem Kadri,C,COL,1990-10-06,192.0,"6' 0""",CAN,L,43,C
 8480145,Neal Pionk,D,WPG,1995-07-29,186.0,"6' 0""",USA,R,44,D
@@ -2706,6 +2711,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8480995,Pontus Holmberg,R,TBL,1999-03-09,202.0,"6' 0""",SWE,L,29,R
 8485406,Porter Martone,R,PHI,2006-10-26,214.0,"6' 3""",CAN,R,94,R
 8481611,Pyotr Kochetkov,G,CAR,1999-06-25,205.0,"6' 3""",RUS,L,52,G
+8483441,Quinn Finley,L,NYI,,,,,,,
 8480800,Quinn Hughes,D,MIN,1999-10-14,170.0,"5' 10""",USA,L,43,D
 8485511,Quinn Hutson,R,EDM,2002-01-01,170.0,"5' 11""",USA,R,20,R
 8466232,Quintin Laing,L,WSH,1979-06-08,193.0,"6' 3""",CAN,L,53,L
@@ -2773,7 +2779,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8474062,Riley Nash,C,NYR,1989-05-09,190.0,"6' 1""",CAN,R,20,C
 8475772,Riley Sheahan,C,BUF,1991-12-07,214.0,"6' 3""",CAN,L,15,C
 8479388,Riley Stillman,D,EDM,1998-03-09,196.0,"6' 1""",CAN,L,70,D
-8479362,Riley Tufte,L,BOS,1998-04-10,220.0,"6' 6""",USA,L,27,L
+8479362,Riley Tufte,L,NJD,1998-04-10,220.0,"6' 6""",USA,L,27,L
 8477642,Rinat Valiev,D,MTL,1995-05-11,215.0,"6' 3""",RUS,L,17,D
 8445550,Rob Blake,D,S.J,1969-12-10,220.0,"6' 4""",CAN,R,4,D
 8467422,Rob Davison,D,N.J,1980-05-01,215.0,"6' 2""",CAN,L,29,D
@@ -2857,7 +2863,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8477974,Ryan MacInnis,C,BUF,1996-02-14,200.0,"6' 4""",USA,L,46,C
 8467988,Ryan Malone,L,NYR,1979-12-01,224.0,"6' 4""",USA,L,12,L
 8474151,Ryan McDonagh,D,TBL,1989-06-13,215.0,"6' 1""",USA,L,27,D
-8480802,Ryan McLeod,C,BUF,1999-09-21,207.0,"6' 2""",CAN,L,71,C
+8480802,Ryan McLeod,C,NYR,1999-09-21,207.0,"6' 2""",CAN,L,71,C
 8480847,Ryan Merkley,D,SJS,2000-08-14,170.0,"5' 11""",CAN,R,6,D
 8468011,Ryan Miller,G,ANA,1980-07-17,168.0,"6' 2""",USA,L,30,G
 8476465,Ryan Murphy,D,N.J,1993-03-31,181.0,"5' 11""",CAN,R,6,D
@@ -2961,8 +2967,8 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8468224,Sean Avery,L,NYR,1980-04-10,195.0,"5' 10""",CAN,L,16,L
 8473905,Sean Bentivoglio,L,NYI,1985-10-16,190.0,"5' 10""",CAN,L,67,L
 8470176,Sean Bergenheim,L,MIN,1984-02-08,201.0,"5' 11""",FIN,L,23,L
-8474744,Sean Collins,C,WSH,1988-12-29,198.0,"6' 1""",CAN,L,53,C
 8473913,Sean Collins,D,WSH,1983-10-30,205.0,"6' 1""",USA,R,62,D
+8474744,Sean Collins,C,WSH,1988-12-29,198.0,"6' 1""",CAN,L,53,C
 8476461,Sean Couturier,C,PHI,1992-12-07,211.0,"6' 3""",CAN,L,14,C
 8479413,Sean Day,D,TBL,1998-01-09,218.0,"6' 3""",CAN,L,74,D
 8480434,Sean Durzi,D,NYR,1998-10-21,195.0,"6' 0""",CAN,R,50,D
@@ -3228,6 +3234,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8477845,Trevor van Riemsdyk,D,PIT,1991-07-24,192.0,"6' 2""",USA,R,57,D
 8480441,Trey Fix-Wolansky,R,CBJ,1999-05-26,186.0,"5' 7""",CAN,R,64,R
 8485468,Trey Taylor,D,DAL,2002-02-04,196.0,"6' 2""",CAN,L,27,D
+8484310,Tristan Allard,L,TBL,,,,,,,
 8482698,Tristan Broz,C,PIT,2002-10-10,204.0,"6' 0""",USA,L,26,C
 8477465,Tristan Jarry,G,EDM,1995-04-29,194.0,"6' 2""",CAN,L,35,G
 8482668,Tristan Lennox,G,NYI,2002-10-21,193.0,"6' 3""",CAN,L,35,G
@@ -3347,7 +3354,7 @@ playerId,name,position,team,birthDate,weight,height,nationality,shootsCatches,pr
 8477970,Vitek Vanecek,G,UTA,1996-01-09,187.0,"6' 2""",CZE,L,41,G
 8471704,Vladimir Mihalik,D,T.B,1987-01-29,246.0,"6' 8""",SVK,L,56,D
 8471743,Vladimir Sobotka,C,BUF,1987-07-02,189.0,"5' 11""",CZE,L,17,C
-8475765,Vladimir Tarasenko,R,MIN,1991-12-13,225.0,"6' 0""",RUS,L,91,R
+8475765,Vladimir Tarasenko,R,NYR,1991-12-13,225.0,"6' 0""",RUS,L,91,R
 8478250,Vladimir Tkachev,L,LAK,1995-10-05,170.0,"5' 10""",RUS,R,21,L
 8473592,Vladimir Zharkov,R,N.J,1988-01-10,205.0,"6' 1""",RUS,L,18,R
 8478882,Vladislav Gavrikov,D,NYR,1995-11-21,215.0,"6' 3""",RUS,L,44,D
