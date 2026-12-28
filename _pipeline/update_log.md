@@ -15,3 +15,4 @@
 - 2026-12-08 00:34 UTC — 929,216 shots, 1,833 shooters; 2026-27: 39,492 shots through 2026-12-07; page opens on 2025-26 (12s)
 - 2026-12-15 08:43 UTC — 933,456 shots, 1,839 shooters; 2026-27: 43,732 shots through 2026-12-15; page opens on 2026-27 (13s)
 - 2026-12-21 20:17 UTC — 937,710 shots, 1,841 shooters; 2026-27: 47,986 shots through 2026-12-21; page opens on 2026-27 (15s)
+- 2026-12-28 21:33 UTC — 940,500 shots, 1,841 shooters; 2026-27: 50,776 shots through 2026-12-28; page opens on 2026-27 (11s)
