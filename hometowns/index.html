@@ -70,6 +70,9 @@ button{font:inherit;color:inherit}
 .head::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--team1) 0 70%,var(--team2) 70% 100%);transition:background .4s}
 .head h1{margin:0;font:700 25px/1.1 "Libre Baskerville",Georgia,serif;letter-spacing:-.01em}
 .head .sub{color:var(--ink-3);font-size:12.5px;margin-top:3px}
+.rmnav{display:flex;flex-wrap:wrap;gap:2px 11px;font-size:12px;font-weight:600}
+.rmnav a{color:var(--accent);text-decoration:none}
+.rmnav a:hover{text-decoration:underline}
 .search{position:relative}
 .search input{width:100%;font:500 15px "Libre Franklin",system-ui,sans-serif;padding:8px 10px 8px 32px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);color:var(--ink);outline:none}
 .search input:focus{border-color:var(--focus);background:var(--panel)}
@@ -306,6 +309,7 @@ button{font:inherit;color:inherit}
       <h1>Where the NHL Grew Up</h1>
       <div class="sub" id="subline">Where today's NHL players, and every NHLer since 1917, were born.</div>
     </div>
+    <nav class="rmnav" aria-label="Ridgeline Maps"><a href="/">&larr; More maps</a><a href="https://ridgelinemaps.com/store?utm_source=hockey.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=hometowns&amp;utm_content=header-shop">Shop map prints</a><a href="https://ridgelinemaps.com/?utm_source=hockey.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=hometowns&amp;utm_content=header-email#block-yui_3_17_2_1_1790861482006_5440">Get new maps by email</a></nav>
     <div class="search">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="q" type="text" placeholder="Find a player or place, or ask: goals from Ontario" autocomplete="off" spellcheck="false" aria-label="Find a player, hometown or city">
@@ -320,7 +324,7 @@ button{font:inherit;color:inherit}
     <div id="teams" role="group" aria-label="Teams"></div>
   </div>
   <div id="body"></div>
-  <div class="foot">Rosters, birthplaces &amp; career stats: NHL.com (<span id="asof"></span>). Birthplace shown as hometown. Team cities geocoded with GeoNames &amp; © OpenStreetMap. Map design: Ridgeline Maps, Edwards, Colorado.</div>
+  <div class="foot">Rosters, birthplaces &amp; career stats: NHL.com (<span id="asof"></span>). Birthplace shown as hometown. Team cities geocoded with GeoNames &amp; © OpenStreetMap. Map design: <a href="https://ridgelinemaps.com/?utm_source=hockey.ridgelinemaps.com&amp;utm_medium=referral&amp;utm_campaign=hometowns&amp;utm_content=footer-home">Ridgeline Maps</a>, Vail, Colorado.</div>
 </aside>
 
 <div id="mapctl">
